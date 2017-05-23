@@ -1,0 +1,1 @@
+Easy Batch is created by [Mahmoud Ben Hassine](http://benas.github.io) with the help of some [awesome contributors](https://github.com/j-easy/easy-batch#awesome-contributors)
