@@ -40,7 +40,7 @@ You can import this maven project into your favorite IDE and tweak the applicati
 
 ## Get source code
 
-The source code is under Git and hosted at GitHub. You can clone the source code using the following command:
+The source code is under Git and hosted on GitHub. You can clone the source code using the following command:
 
 ```sh
  $>git clone https://github.com/EasyBatch/easybatch-framework.git
