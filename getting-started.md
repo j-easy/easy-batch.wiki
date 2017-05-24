@@ -21,7 +21,7 @@ If you use maven, add the following dependency to your project:
 The quick start archetype generates a skeleton project with the right dependency to the framework's core.
 In order to generate a quick start project, just run the following command:
 
-```sh
+```Shell
  $>mvn archetype:generate \
     -DarchetypeGroupId=org.easybatch \
     -DarchetypeArtifactId=easybatch-archetype \
@@ -31,7 +31,7 @@ In order to generate a quick start project, just run the following command:
 You will be asked for your project's groupId, artifactId, version and base package.
 Once finished, you will get a fully functional sample batch application that you can run with the following command:
 
-```sh
+```Shell
  $>mvn compile exec:java -Dexec.mainClass=${your.base.package}.App
 ```
 
@@ -42,7 +42,7 @@ You can import this maven project into your favorite IDE and tweak the applicati
 
 The source code is under Git and hosted on GitHub. You can clone the source code using the following command:
 
-```sh
+```Shell
  $>git clone https://github.com/EasyBatch/easybatch-framework.git
 ```
 
@@ -52,7 +52,7 @@ Or [download](https://github.com/EasyBatch/easybatch-framework/archive/master.zi
 
 The project is built using maven. To build binaries from the source code, use the following commands:
 
-```sh
+```Shell
  $>cd easybatch-framework
  $>mvn install
 ```
