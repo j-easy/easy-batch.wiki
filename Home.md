@@ -89,17 +89,3 @@ jobExecutor.shutdown();
 ```
 
 Easy Batch makes your code declarative, intuitive, easy to read, understand, test and maintain.
-
-# Credits
-
-* **YOURKIT** : Many thanks to [YourKit, LLC](https://www.yourkit.com/) for providing a free license of [YourKit Java Profiler](https://www.yourkit.com/java/profiler/index.jsp) to kindly support the development of Easy Batch.
-
-[[images/logo/yourkit-logo.png]]
-
-* **JETBRAINS** : Many thanks to [JetBrains](https://www.jetbrains.com/) for providing a free license of [IntelliJ IDEA](https://www.jetbrains.com/idea/) to kindly support the development of Easy Batch.
-
-[[images/logo/intellijidea-logo.png]]
-
-* **TRAVIS CI** : Many thanks to [Travis CI](https://travis-ci.org/) for providing a free continuous integration service for open source projects.
-
-[[images/logo/travisci-logo.png]]
