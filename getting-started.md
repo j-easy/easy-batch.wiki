@@ -4,7 +4,7 @@ Easy Batch requires a Java 1.7+ runtime.
 
 ## Maven artifact
 
-To use Easy Batch, you have to add easybatch-core-5.0.0.jar to your application's classpath.
+To use Easy Batch, you have to add `easybatch-core-5.0.0.jar` to your application's classpath.
 
 If you use maven, add the following dependency to your project:
 
@@ -43,16 +43,16 @@ You can import this maven project into your favorite IDE and tweak the applicati
 The source code is under Git and hosted on GitHub. You can clone the source code using the following command:
 
 ```Shell
- $>git clone https://github.com/EasyBatch/easybatch-framework.git
+ $>git clone https://github.com/j-easy/easy-batch.git
 ```
 
-Or [download](https://github.com/EasyBatch/easybatch-framework/archive/master.zip) the source code in a zip file.
+Or [download](https://github.com/j-easy/easy-batch/archive/master.zip) the source code in a zip file.
 
 ## Build binaries
 
 The project is built using maven. To build binaries from the source code, use the following commands:
 
 ```Shell
- $>cd easybatch-framework
+ $>cd easy-batch
  $>mvn install
 ```
