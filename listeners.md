@@ -111,7 +111,7 @@ Here are some use cases:
 * Custom Pre/Post processing for each record
 * etc
 
-==== Batch listener
+# Batch listener
 
 The `BatchListener` allows you to get notified before/after processing each batch:
 
