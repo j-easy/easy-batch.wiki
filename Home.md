@@ -64,7 +64,7 @@ The motivation behind the framework is to make your life easier. Easy Batch is a
 
 Easy Batch jobs are simple processing pipelines. Records are read in sequence from a data source, processed in pipeline and written in batches to a data sink:
 
-![batch-process](http://www.easybatch.org/img/eb/batch-processing.png)
+[[images/batch-processing.png]]
 
 Easy Batch provides the `Record` and `Batch` APIs to abstract data format and process records in a consistent way regardless of the data source/sink types.
 
