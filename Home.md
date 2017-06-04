@@ -4,6 +4,8 @@ Welcome to the Easy Batch wiki! Easy Batch is a framework that aims to simplify 
 
 The motivation behind the framework is to make your life easier. Easy Batch is a lightweight framework that you can configure easily with a fluent Java API and run in a standalone mode or embedded in an application server.
 
+<div align="center">
+
 <table>
 	<thead>
 	<tr>
@@ -55,6 +57,8 @@ The motivation behind the framework is to make your life easier. Easy Batch is a
 	</tr>
 	</tbody>
 </table>
+
+</div>
 
 # How does it work?
 
