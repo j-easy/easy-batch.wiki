@@ -90,7 +90,7 @@ jobExecutor.shutdown();
 
 Easy Batch makes your code declarative, intuitive, easy to read, understand, test and maintain.
 
-# Acknowledgments
+# Credits
 
 * **YOURKIT** : Many thanks to [YourKit, LLC](https://www.yourkit.com/) for providing a free license of [YourKit Java Profiler](https://www.yourkit.com/java/profiler/index.jsp) to kindly support the development of Easy Batch.
 
