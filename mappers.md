@@ -1,6 +1,6 @@
 Easy Batch development is POJO-centric and has been designed with the idea that input records should be projected in the object oriented world and not used in their original raw format.
 
-It is the `RecordMapper` that lets you map input record payloads to your domain objects. You can register an implementation of the `RecordMapper` interface as follows:
+It is the `RecordMapper` that lets you map input record payloads to domain objects. You can register an implementation of the `RecordMapper` interface as follows:
 
 ```java
 Job job = new JobBuilder()
