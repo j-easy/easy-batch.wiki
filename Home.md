@@ -70,7 +70,7 @@ Easy Batch provides the `Record` and `Batch` APIs to abstract data format and pr
 
 # Show me the code!
 
-Let's suppose you have to deal with tweets represented by a Tweet class. Here is an example:
+Let's suppose you have some tweets represented by a `Tweet` class and you want to transform them from CSV to XML. Here is how to do it with Easy Batch:
 
 ```java
 Job job = JobBuilder.aNewJob()
@@ -83,12 +83,12 @@ Job job = JobBuilder.aNewJob()
     .batchSize(10)
     .build();
 
-JobReport report = new JobExecutor().execute(job);
+JobExecutor jobExecutor = new JobExecutor();
+JobReport report = jobExecutor.execute(job);
+jobExecutor.shutdown();
 ```
 
-Can you guess what does this example do? Easy, isn't it?
-
-This is what Easy Batch is all about! Making your code declarative, intuitive, easy to read, understand, test and maintain.
+Easy Batch makes your code declarative, intuitive, easy to read, understand, test and maintain.
 
 # Acknowledgments
 
