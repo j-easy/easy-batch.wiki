@@ -66,7 +66,7 @@ Easy Batch jobs are simple processing pipelines. Records are read in sequence fr
 
 ![batch-process](http://www.easybatch.org/img/eb/batch-processing.png)
 
-Easy Batch provides the Record and Batch APIs to abstract data format and process records in a consistent way regardless of the data source type.
+Easy Batch provides the `Record` and `Batch` APIs to abstract data format and process records in a consistent way regardless of the data source/sink types.
 
 # Show me the code!
 
