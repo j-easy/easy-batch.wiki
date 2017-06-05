@@ -20,8 +20,7 @@ Job job = new JobBuilder()
 You can then use any standard JMX compliant tool such as VisualVM to visualize monitoring attributes.
 The screenshot below shows an example of job monitoring using https://visualvm.github.io/[VisualVM]:
 
-[.text-center]
-image::jmx.png[width="80%", height="80%"]
+[[images/jmx.png]]
 
 JMX monitoring is disabled by default.
 
