@@ -51,7 +51,7 @@ Please refer to the [official documentation](http://docs.oracle.com/javase/7/doc
 
 ## 10. Is there a micro benchmark for Easy Batch jobs?
 
-Yes, [here](https://github.com/j-easy/easy-batch-benchmarks) it is.
+Yes, [here](https://github.com/j-easy/easy-batch/tree/master/easybatch-benchmarks) it is.
 It uses [JMH](http://openjdk.java.net/projects/code-tools/jmh/) to measure the potential overhead of Easy Batch jobs.
 You can follow detailed instructions to launch the benchmark and see results.
 
