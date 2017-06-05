@@ -20,7 +20,7 @@
     * [[Validators|validators]]
     * [[Listeners|listeners]]
 
-* [Tutorials](https://github.com/j-easy/easy-batch/tree/master/easy-batch-tutorials)
+* [Tutorials](https://github.com/j-easy/easy-batch/easybatch-tutorials)
 
 * Get involved
   * [Release notes](https://github.com/j-easy/easy-batch/releases)
