@@ -2,8 +2,7 @@
 
 Easy Batch is all about processing a data source in batch mode:
 
-[.text-center]
-image::overview.png[width="70%", height="70%"]
+[[images/overview.png]]
 
 * First, you need to build a `Job` using a `JobBuilder` by specifying `JobParameters`
 * Then, you execute your job using a `JobExecutor`
@@ -18,8 +17,7 @@ The framework provides `Record` and `Batch` APIs to abstract data format and pro
 A record can be a line in a flat file, a tag in a XML file, a row in a database table, a file in a folder, etc.
 Here are some examples of records:
 
-[.text-center]
-image::record-samples.jpg[width="80%", height="80%"]
+[[images/record-samples.jpg]]
 
 The generic `Record` interface is an abstraction of all record types:
 
@@ -42,7 +40,6 @@ A record has a header and a payload:
 
 Records are read in sequence and submitted to a processing pipeline where each record is piped out from one processor to the next one:
 
-[.text-center]
-image::batch-processing.png[width="100%", height="100%"]
+[[images/batch-processing.png]]
 
 Once a batch is complete, records are written in batches to the data sink. A set of records is represented by the `Batch` API.
