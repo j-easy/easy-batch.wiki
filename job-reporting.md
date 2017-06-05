@@ -73,7 +73,7 @@ To use the `HtmlJobReportFormatter`, you should add the `easybatch-tools` module
 <dependency>
     <groupId>org.easybatch</groupId>
     <artifactId>easybatch-tools</artifactId>
-    <version>{revnumber}</version>
+    <version>5.0.0</version>
 </dependency>
 ```
 
@@ -103,7 +103,7 @@ To use the job report merger, first you need to add the `easybatch-tools` module
 <dependency>
     <groupId>org.easybatch</groupId>
     <artifactId>easybatch-tools</artifactId>
-    <version>{revnumber}</version>
+    <version>5.0.0</version>
 </dependency>
 ```
 
