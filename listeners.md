@@ -17,8 +17,7 @@ public interface JobListener {
 
 The next figure shows when each method of the `JobListener` is called in the processing workflow:
 
-[.text-center]
-image::job-listener.png[width="100%", height="100%"]
+[[images/job-listener.png]]
 
 You can register a custom job listener using the `JobBuilder` API:
 
@@ -64,8 +63,7 @@ public interface RecordWriterListener {
 
 Here is when each method is called in the processing workflow:
 
-[.text-center]
-image::reader-writer-listener.png[width="100%", height="100%"]
+[[images/reader-writer-listener.png]]
 
 You can register a custom record reader/writer listener using the `JobBuilder` API:
 
@@ -94,8 +92,7 @@ public interface PipelineListener {
 
 Here is when each method is called in the processing workflow:
 
-[.text-center]
-image::pipeline-listener.png[width="100%", height="100%"]
+[[images/pipeline-listener.png]]
 
 You can register a custom pipeline listener using the `JobBuilder` API:
 
@@ -131,8 +128,7 @@ public interface BatchListener {
 
 Here is when each method is called in the processing workflow:
 
-[.text-center]
-image::batch-listener.png[width="100%", height="100%"]
+[[images/batch-listener.png]]
 
 You can register a custom batch listener using the `JobBuilder` API:
 
