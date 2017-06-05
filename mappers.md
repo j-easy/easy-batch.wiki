@@ -10,7 +10,7 @@ Job job = new JobBuilder()
 
 There are several built-in record mappers to map records from a variety of data formats:
 
-|Record mapper |Expected record type |Module |Description
+|Record mapper|Expected record type|Module|Description
 |-|-|-|-|
 |DelimitedRecordMapper|StringRecord|easybatch-flatfile|Maps delimited-values records to Java objects
 |FixedLengthRecordMapper|StringRecord|easybatch-flatfile|Maps fixed-length field records to Java objects
