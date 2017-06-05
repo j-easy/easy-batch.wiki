@@ -65,8 +65,7 @@ String htmlReport = new HtmlJobReportFormatter().formatReport(report);
 
 The following is an example of HTML report:
 
-[.text-center]
-image::report.png[width="90%", height="90%"]
+[[images/report.png]]
 
 To use the `HtmlJobReportFormatter`, you should add the `easybatch-tools` module to your dependencies:
 
@@ -85,8 +84,7 @@ You can also provide your own implementation of the `JobReportFormatter` interfa
 When you run multiple jobs to process a data source in parallel, each job will generate a partial report for the data partition it has processed.
 You may want to merge partial reports into a consolidated one. This is where the `JobReportMerger` comes to the rescue:
 
-[.text-center]
-image::report-merger.jpg[width="60%", height="60%"]
+[[images/report-merger.jpg]]
 
 The merged report is defined as follows:
 
