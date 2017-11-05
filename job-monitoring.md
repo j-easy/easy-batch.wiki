@@ -24,6 +24,8 @@ The screenshot below shows an example of job monitoring using [VisualVM](https:/
 
 JMX monitoring is disabled by default.
 
+NB: You must ensure that JMX-enabled jobs have a unique name. Otherwise, notifications will be mixed or lost.
+
 # Listen to JMX notifications
 
 When you enable JMX monitoring, the job monitor will automatically send notifications about execution progress. In order to listen to these notifications, you need to:
