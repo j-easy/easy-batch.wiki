@@ -4,7 +4,7 @@ Easy Batch requires a Java 1.7+ runtime.
 
 ## Maven artifact
 
-To use Easy Batch, you have to add `easybatch-core-5.1.0.jar` to your application's classpath.
+To use Easy Batch, you have to add `easybatch-core-5.2.0.jar` to your application's classpath.
 
 If you use maven, add the following dependency to your project:
 
@@ -12,7 +12,7 @@ If you use maven, add the following dependency to your project:
 <dependency>
     <groupId>org.easybatch</groupId>
     <artifactId>easybatch-core</artifactId>
-    <version>5.1.0</version>
+    <version>5.2.0</version>
 </dependency>
 ```
 
@@ -25,7 +25,7 @@ In order to generate a quick start project, just run the following command:
  $>mvn archetype:generate \
     -DarchetypeGroupId=org.easybatch \
     -DarchetypeArtifactId=easybatch-archetype \
-    -DarchetypeVersion=5.1.0
+    -DarchetypeVersion=5.2.0
 ```
 
 You will be asked for your project's groupId, artifactId, version and base package.
