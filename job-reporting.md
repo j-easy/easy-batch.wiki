@@ -103,7 +103,7 @@ To use the job report merger, first you need to add the `easybatch-tools` module
 <dependency>
     <groupId>org.easybatch</groupId>
     <artifactId>easybatch-tools</artifactId>
-    <version>5.1.0</version>
+    <version>5.2.0</version>
 </dependency>
 ```
 
