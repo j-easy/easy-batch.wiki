@@ -28,6 +28,7 @@ There are several built-in implementations for commonly used filters:
 |RecordNumberBetweenFilter|Record|easybatch-core|Filter records if their number is inside a given range.
 |RecordNumberGreaterThanFilter|Record|easybatch-core|Filters records if their number is greater than a given number
 |RecordNumberLowerThanFilter|Record|easybatch-core|Filters records if their number is lower than a given number
+|FilteredRecordsSavingRecordFilter|Record|easybatch-core|Saves filtered records for later use
 |FileExtensionFilter|FileRecord|easybatch-core|Filter File records having a file name ending with a given extension
 |JmsPoisonRecordFilter|JmsPoisonMessage|easybatch-jms|Filter JMS poison records
 |PoisonRecordFilter|PoisonRecord|easybatch-core|Filter poison records
