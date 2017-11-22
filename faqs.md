@@ -41,7 +41,10 @@ This factory bean can be used by importing the `easybatch-spring` module.
 ## 8. How does Easy Batch compare to Spring Batch?</a>
 Spring Batch is an advanced batch processing framework with a very rich features set such as flows, remoting, partitioning, automatic retry on failure, etc.
 Easy Batch is a bit like Spring Batch, but much smaller and not as bright! It's a simple and lightweight framework that can be learned quickly and used easily for the majority of batch processing use cases.
-Easy Batch does not compete with Spring Batch but tries to provide an alternative that is easier to learn, configure and use.
+Easy Batch does not compete with Spring Batch but tries to provide an alternative that is easier to learn, configure and use. A detailed comparison between Easy Batch and Spring Batch can be found in the following blog posts:
+
+* [Spring Batch vs Easy Batch: Feature comparison](http://benas.github.io/2014/03/03/spring-batch-vs-easy-batch-feature-comparison.html)
+*  [Spring Batch vs Easy Batch: Performance comparison](http://benas.github.io/2015/02/15/spring-batch-vs-easy-batch-performance-comparison.html)
 
 ## 9. How can I configure Easy Batch logging ?
 
