@@ -42,4 +42,4 @@ Records are read in sequence and submitted to a processing pipeline where each r
 
 [[images/batch-processing.png]]
 
-Once a batch is complete, records are written in batches to the data sink. A set of records is represented by the `Batch` API.
+Once a batch is complete, records are written in batches to the data sink. A batch of records is represented by the `Batch` API.
