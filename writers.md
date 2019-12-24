@@ -66,4 +66,4 @@ while workers are still processing those records.
 Hence, the master job will close the database connection and the dispatched JDBC records are no more usable since their payload depend on the connection that has been closed by the master job!
 
 A solution to this problem is to make the master job map JDBC records to domain objects and dispatch those objects safely to workers.
-You can find an example in the [fork/join tutorial](https://github.com/j-easy/easy-batch/easy-batch-tutorials/tree/master/src/main/java/org/easybatch/tutorials/advanced/parallel#processing-data-in-parallel-with-forkjoin-model).
+You can find an example in the [fork/join tutorial](https://github.com/j-easy/easy-batch/tree/master/easybatch-tutorials/src/main/java/org/easybatch/tutorials/advanced/parallel#processing-data-in-parallel-with-forkjoin-model).
