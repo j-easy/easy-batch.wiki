@@ -16,6 +16,19 @@ If you use maven, add the following dependency to your project:
 </dependency>
 ```
 
+## Use a snapshot version
+
+The current development version is `5.3.0-SNAPSHOT`. To use this snapshot version, you need to decalre sonatype's snapshot repository in your `pom.xml`:
+
+```xml
+<repository>
+    <id>ossrh</id>
+    <url>https://oss.sonatype.org/content/repositories/snapshots</url>
+</repository>
+```
+
+or download the jar directly from this [repository](https://oss.sonatype.org/content/repositories/snapshots/org/easybatch/easybatch-core/5.3.0-SNAPSHOT/).
+
 ## Quick start archetype
 
 The quick start archetype generates a skeleton project with the right dependency to the framework's core.
