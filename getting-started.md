@@ -18,7 +18,7 @@ If you use maven, add the following dependency to your project:
 
 ## Use a snapshot version
 
-The current development version is `5.3.1-SNAPSHOT`. To use this snapshot version, you need to decalre sonatype's snapshot repository in your `pom.xml`:
+The current development version is `6.0.0-SNAPSHOT`. To use this snapshot version, you need to decalre sonatype's snapshot repository in your `pom.xml`:
 
 ```xml
 <repository>
@@ -27,7 +27,17 @@ The current development version is `5.3.1-SNAPSHOT`. To use this snapshot versio
 </repository>
 ```
 
-or download the jar directly from this [repository](https://oss.sonatype.org/content/repositories/snapshots/org/easybatch/easybatch-core/5.3.1-SNAPSHOT/).
+or download the jar directly from this [repository](https://oss.sonatype.org/content/repositories/snapshots/org/jeasy/easy-batch-core/6.0.0-SNAPSHOT/).
+
+NB: Please note that starting from v6, the maven coordinates of Easy Batch artifacts will change as follows:
+
+```xml
+<dependency>
+    <groupId>org.jeasy</groupId>
+    <artifactId>easy-batch-{$moduleName}</artifactId>
+    <version>6.0.0-SNAPSHOT</version>
+</dependency>
+```
 
 ## Quick start archetype
 
