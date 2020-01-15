@@ -1,6 +1,15 @@
 ## Prerequisite
 
-Easy Batch requires a Java 1.7+ runtime.
+Easy Batch requires a Java runtime. Here are Java versions required for each Easy Batch version:
+
+| Easy Random version  | Minimum Java version |
+| -------------------- |:--------------------:|
+| 1.x                  | 1.5                  |
+| 2.x                  | 1.5                  |
+| 3.x                  | 1.6                  |
+| 4.x                  | 1.6                  |
+| 5.x                  | 1.7                  |
+| 6.x                  | 8                    |
 
 ## Maven artifact
 
