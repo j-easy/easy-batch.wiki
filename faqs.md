@@ -36,7 +36,7 @@ You can also use a `JobMonitorProxy` and register a `JobMonitoringListener` to l
 ## 7. Can I use Easy Batch with Spring?
 
 Yes. the `JobFactoryBean` can be used to configure and declare Easy Batch jobs as Spring beans.
-This factory bean can be used by importing the `easybatch-spring` module.
+This factory bean can be used by importing the `easy-batch-spring` module.
 
 ## 8. How does Easy Batch compare to Spring Batch?</a>
 Spring Batch is an advanced batch processing framework with a very rich features set such as flows, remoting, partitioning, automatic retry on failure, etc.
@@ -48,16 +48,15 @@ Easy Batch does not compete with Spring Batch but tries to provide an alternativ
 
 ## 9. How can I configure Easy Batch logging ?
 
-Easy Batch uses the `java.util.logging` API. This choice has been made to make the framework have no dependencies. By default, Easy Batch logs messages to the standard output.
-Please refer to the [official documentation](http://docs.oracle.com/javase/7/docs/technotes/guides/logging/overview.html) of the `java.util.logging` API for all details about how to customize it.
+Easy Batch used to rely on the `java.util.logging` API to minimise dependencies. As of v5.3, [SLF4J](http://www.slf4j.org) is used for logging. So you can use any logging framework compatible with SLF4J.
 
 
 ## 10. Is there a micro benchmark for Easy Batch jobs?
 
-Yes, [here](https://github.com/j-easy/easy-batch/tree/master/easybatch-benchmarks) it is.
-It uses [JMH](http://openjdk.java.net/projects/code-tools/jmh/) to measure the potential overhead of Easy Batch jobs.
-You can follow detailed instructions to launch the benchmark and see results.
+Talking about "Micro"-benchmarks for batch applications is not correct. Benchmarking batch applications is hard as the majority of real world jobs interact with external resources (databases, file systems, etc).
 
+We used to provide a [JMH](http://openjdk.java.net/projects/code-tools/jmh/) based benchmark to measure the potential overhead of Easy Batch jobs but it has been removed. Benchmarking batch applications heavily depends on the use case, so the best way to measure any potential overhead is to give it a try on your use case (and compare it to other frameworks).
 
 ## 11. I have another question, How do I do?
-Feel free to ask your question on the [forum](https://groups.google.com/d/forum/easy-batch) or on [Gitter](https://gitter.im/j-easy/easy-batch)
+
+Feel free to ask your question on [Gitter](https://gitter.im/j-easy/easy-batch).
