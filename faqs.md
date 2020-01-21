@@ -55,7 +55,7 @@ Easy Batch used to rely on the `java.util.logging` API to minimise dependencies.
 
 Talking about "Micro"-benchmarks for batch applications is not correct. Benchmarking batch applications is hard as the majority of real world jobs interact with external resources (databases, file systems, etc).
 
-We used to provide a [JMH](http://openjdk.java.net/projects/code-tools/jmh/) based benchmark to measure the potential overhead of Easy Batch jobs but it has been removed. Benchmarking batch applications heavily depends on the use case, so the best way to measure any potential overhead is to give it a try on your use case (and compare it to other frameworks).
+We used to provide a [JMH](http://openjdk.java.net/projects/code-tools/jmh/) based benchmark to measure the potential overhead of Easy Batch jobs but [it has been removed](https://github.com/j-easy/easy-batch/commit/cf05464ea76440474c3b40f7ff472004f8cfa657). Benchmarking batch applications heavily depends on the use case, so the best way to measure any potential overhead is to give it a try on your use case (and compare it to other frameworks).
 
 ## 11. I have another question, How do I do?
 
