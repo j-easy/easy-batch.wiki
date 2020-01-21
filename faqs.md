@@ -7,7 +7,7 @@ Please refer to the [user guide](https://github.com/j-easy/easy-batch/wiki/reade
 
 ## 2. How does Easy Batch write data to a data sink?
 
-Easy Batch writes record in batches. Most APIs provide a way to write data in bulk mode for performance reasons.
+Easy Batch writes records in batches. Most APIs provide a way to write data in bulk mode for performance reasons.
 The `RecordWriter` abstraction is designed to work this way. The `writeRecords` method takes a batch of records and writes them as a unit to the data sink.
 Usually, the write operation is performed within a transaction boundary so records are written in unit or rolled back for re-processing.
 Easy Batch provides several implementations of the `RecordWriter` interface to write data to a variety of data sinks.
