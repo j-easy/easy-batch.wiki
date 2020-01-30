@@ -38,13 +38,16 @@ You can also use a `JobMonitorProxy` and register a `JobMonitoringListener` to l
 Yes. the `JobFactoryBean` can be used to configure and declare Easy Batch jobs as Spring beans.
 This factory bean can be used by importing the `easy-batch-spring` module.
 
-## 8. How does Easy Batch compare to Spring Batch?</a>
+## 8. How does Easy Batch compare to Spring Batch?
+
 Spring Batch is an advanced batch processing framework with a very rich features set such as flows, remoting, partitioning, automatic retry on failure, etc.
 Easy Batch is a bit like Spring Batch, but much smaller and not as bright! It's a simple and lightweight framework that can be learned quickly and used easily for the majority of batch processing use cases.
 Easy Batch does not compete with Spring Batch but tries to provide an alternative that is easier to learn, configure and use. A detailed comparison between Easy Batch and Spring Batch can be found in the following blog posts:
 
 * [Spring Batch vs Easy Batch: Feature comparison](http://benas.github.io/2014/03/03/spring-batch-vs-easy-batch-feature-comparison.html)
 *  [Spring Batch vs Easy Batch: Performance comparison](http://benas.github.io/2015/02/15/spring-batch-vs-easy-batch-performance-comparison.html)
+
+Compared to Spring Batch, a job in Easy Batch is like a Spring Batch job having a single chunk-oriented step and using an in-memory job repository.
 
 ## 9. Why does Easy Batch not persist job state in a database like Spring Batch?
 
@@ -62,9 +65,9 @@ disadvantage for the majority of job executions to the profit of a minority of f
 
 That said, its possible to persist the job state in a persistent store if necessary. You can find an example in the [Restart a failed job tutorial](https://github.com/j-easy/easy-batch/tree/master/easy-batch-tutorials/src/main/java/org/jeasy/batch/tutorials/advanced/restart).
 
-## 10. Why does Easy Batch not provide a `Step` concept?
+## 10. Why does Easy Batch not provide a `Step` concept like Spring Batch?
 
-Easy Batch does not implement batch jobs as a workflow of steps and this is on purpose. Implementing workflows should be delegated to workflow engines like [Easy Flows](https://github.com/j-easy/easy-flows). A job in Easy Batch is a single task having the sole responsibility of reading/processing/writing data from a source to a target.
+Easy Batch does not implement batch jobs as a workflow of steps and this is on purpose. Implementing workflows should be delegated to workflow engines like [Easy Flows](https://github.com/j-easy/easy-flows). Easy Batch was specifically designed for simple ETL jobs. A job in Easy Batch is a single task that has the sole responsibility of reading/processing/writing data from a source to a target.
 
 ## 11. How can I configure Easy Batch logging ?
 
