@@ -51,7 +51,7 @@ The motivation behind the framework is to make your life easier. Easy Batch is a
 		<td>x</td>
 	</tr>
 	<tr>
-		<td>Job Monitoring / Scheduling</td>
+		<td>Job Monitoring</td>
 		<td></td>
 		<td>x</td>
 	</tr>
