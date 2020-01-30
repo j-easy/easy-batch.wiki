@@ -57,22 +57,26 @@ Persisting the job state during the execution is not only expensive in terms of 
 but also requires additional setup, configuration and maintenance.
 
 If you think about it, the failure rate of batch jobs is always neglectable compared to
-the success rate (even if the failure rate is high), so adding such a feature will put an unfair
+the success rate (even if the failure rate is high!), so adding such a feature will put an unfair
 disadvantage for the majority of job executions to the profit of a minority of failures.
 
 That said, its possible to persist the job state in a persistent store if necessary. You can find an example in the [Restart a failed job tutorial](https://github.com/j-easy/easy-batch/tree/master/easy-batch-tutorials/src/main/java/org/jeasy/batch/tutorials/advanced/restart).
 
-## 10. How can I configure Easy Batch logging ?
+## 10. Why does Easy Batch not provide a `Step` concept?
+
+Easy Batch does not implement batch jobs as a workflow of steps and this is on purpose. Implementing workflows should be delegated to workflow engines like [Easy Flows](https://github.com/j-easy/easy-flows). A job in Easy Batch is a single task having the sole responsibility of reading/processing/writing data from a source to a target.
+
+## 11. How can I configure Easy Batch logging ?
 
 Easy Batch used to rely on the `java.util.logging` API to minimise dependencies. As of v5.3, [SLF4J](http://www.slf4j.org) is used for logging. So you can use any logging framework compatible with SLF4J.
 
 
-## 11. Is there a micro benchmark for Easy Batch jobs?
+## 12. Is there a micro benchmark for Easy Batch jobs?
 
 Talking about "Micro"-benchmarks for batch applications is not correct. Benchmarking batch applications is hard as the majority of real world jobs interact with external resources (databases, file systems, etc).
 
 We used to provide a [JMH](http://openjdk.java.net/projects/code-tools/jmh/) based benchmark to measure the potential overhead of Easy Batch jobs but [it has been removed](https://github.com/j-easy/easy-batch/commit/cf05464ea76440474c3b40f7ff472004f8cfa657) because we think JMH is not the right tool to benchmark batch jobs. Benchmarking batch applications heavily depends on the use case, so the best way to measure any potential overhead is to give it a try on your use case (and compare it to other frameworks).
 
-## 11. I have another question, How do I do?
+## 13. I have another question, How do I do?
 
 Feel free to ask your question on [Gitter](https://gitter.im/j-easy/easy-batch).
