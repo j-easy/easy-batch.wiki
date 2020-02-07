@@ -66,8 +66,3 @@ Job job = new JobBuilder()
         .mapper(new XmlRecordMapper(MyPojoType.class, myXsdFile))
         .build();
 ```
-
-### Json to object mapping
-
-Easy Batch does not provide support for JSON mapping yet. The goal is to use the reference implementation of JSON-B. As of version 5.1.0, the reference implementation of JSON-B is not available yet.
-Built-in support for JSON mapping will be provided as soon as the reference implementation of JSON-B will become available. You can still use `easybatch-jackson` and `easybatch-gson` modules which provide JSON mapping using third party libraries.
