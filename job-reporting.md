@@ -40,11 +40,6 @@ public class RecordProcessingTimeCalculator implements PipelineListener, JobList
     }
 
     @Override
-    public void beforeJobStart(JobParameters jobParameters) {
-        // no op
-    }
-
-    @Override
     public void afterJobEnd(JobReport jobReport) {
         jobReport.getMetrics().addMetric(
             "Record processing time average (in ms)",
@@ -52,32 +47,6 @@ public class RecordProcessingTimeCalculator implements PipelineListener, JobList
     }
 }
 ```
-
-# Format a job report
-
-You can format reports using the `JobReportFormatter` interface.
-
-The `HtmlJobReportFormatter` implements this interface to format reports in HTML:
-
-```java
-String htmlReport = new HtmlJobReportFormatter().formatReport(report);
-```
-
-The following is an example of HTML report:
-
-[[images/report.png]]
-
-To use the `HtmlJobReportFormatter`, you should add the `easybatch-tools` module to your dependencies:
-
-```xml
-<dependency>
-    <groupId>org.easybatch</groupId>
-    <artifactId>easybatch-tools</artifactId>
-    <version>5.2.0</version>
-</dependency>
-```
-
-You can also provide your own implementation of the `JobReportFormatter` interface to format reports to custom formats.
 
 # Merge job reports
 
@@ -97,17 +66,7 @@ The merged report is defined as follows:
 * The final status is COMPLETED (if all partials are completed) or FAILED (if one of partials has failed).
 * The final name is the concatenation of partial job names.
 
-To use the job report merger, first you need to add the `easybatch-tools` module to your dependencies:
-
-```xml
-<dependency>
-    <groupId>org.easybatch</groupId>
-    <artifactId>easybatch-tools</artifactId>
-    <version>5.2.0</version>
-</dependency>
-```
-
-Then you can use the following snippet to get a merged report:
+You can use the job report merger as follows:
 
 ```java
 JobReportMerger reportMerger = new DefaultJobReportMerger();
