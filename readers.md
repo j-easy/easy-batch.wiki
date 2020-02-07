@@ -67,3 +67,9 @@ You can specify the maximum number of rows to fetch using the `maxResults` param
 ### Reading data from multiple files
 
 It is possible to read data from multiple files using a `MultiFileRecordReader`. This assumes that all files have the same format. A `MultiFileRecordReader` reads files in sequence and all records are passed to the processing pipeline as if they were read from the same file. There are 4 `MultiFileRecordReader`s : `MultiFlatFileRecordReader`, `MultiXmlFileRecordReader`, `MultiJsonFileRecordReader` and `MultiYamlFileRecordReader` to read multiples flat, xml, json and yaml files respectively.
+
+### `JdbcRecord` caveat
+
+The `JdbcRecordReader` produces records of type `JdbcRecord`. A `JdbcRecord` has a `java.sql.ResultSet` as payload. In a scenario where you have a master job that reads data from a relational database and dispatch them to workers, the master job could have finished reading the data source and dispatched all records to worker queues, while workers are still processing those records. Hence, the master job will close the database connection and the dispatched JDBC records are no more usable since their payload depend on the connection that has been closed by the master job!
+
+A solution to this problem is to make the master job map JDBC records to domain objects and dispatch those objects safely to workers. You can find an example in the [fork/join tutorial](https://github.com/j-easy/easy-batch/tree/master/easybatch-tutorials/src/main/java/org/easybatch/tutorials/advanced/parallel#processing-data-in-parallel-with-forkjoin-model).
