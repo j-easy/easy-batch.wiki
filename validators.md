@@ -14,5 +14,5 @@ The following table lists built-in validators and how to use them:
 
 |Validator |Module |Description
 |-|-|-|
-|BeanValidationRecordValidator|easybatch-validation|uses the [Bean Validation API](http://jcp.org/en/jsr/detail?id=303) to validate domain objects
-|XmlRecordValidator|easybatch-xml|uses JAXB to validate domain objects against an XML schema
+|BeanValidationRecordValidator|easy-batch-validation|uses the [Bean Validation API](http://jcp.org/en/jsr/detail?id=303) to validate domain objects
+|XmlRecordValidator|easy-batch-xml|uses JAXB to validate domain objects against an XML schema
