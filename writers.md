@@ -60,5 +60,8 @@ This will make the writer retries at most 5 times waiting one second between eac
 
 ### Batch scanning
 
-TBD
+When activated, batch scanning will be kicked in when an exception occurs during the batch writing. Records will be attempted to be written one by one as a singleton batch. This allows to skip faulty records and continue the job execution instead of failing the entire job at the first failed batch.
+
+Heads up❗️: This feature works well with transactional writers where a failed write operation can be re-executed without side effects. However, a known limitation is that when used with a non-transactional writer, items might be written twice (like in the case of a file writer where the output stream is flushed before the
+exception occurs). To prevent this, a manual rollback action should be done in `BatchListener#onBatchWritingException` method.
 
