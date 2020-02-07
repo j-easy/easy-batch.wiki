@@ -13,21 +13,21 @@ Easy Batch requires a Java runtime. Here are Java versions required for each Eas
 
 ## Maven artifact
 
-To use Easy Batch, you have to add `easybatch-core-5.3.0.jar` to your application's classpath.
+To use Easy Batch, you have to add the `easy-batch-core-6.0.0.jar` to your application's classpath.
 
 If you use maven, add the following dependency to your project:
 
 ```xml
 <dependency>
-    <groupId>org.easybatch</groupId>
-    <artifactId>easybatch-core</artifactId>
-    <version>5.3.0</version>
+    <groupId>org.jeasy</groupId>
+    <artifactId>easy-batch-core</artifactId>
+    <version>6.0.0</version>
 </dependency>
 ```
 
 ## Use a snapshot version
 
-The current development version is `6.0.0-SNAPSHOT`. To use this snapshot version, you need to decalre sonatype's snapshot repository in your `pom.xml`:
+The current development version is `6.0.1-SNAPSHOT`. To use this snapshot version, you need to decalre sonatype's snapshot repository in your `pom.xml`:
 
 ```xml
 <repository>
@@ -36,17 +36,7 @@ The current development version is `6.0.0-SNAPSHOT`. To use this snapshot versio
 </repository>
 ```
 
-or download the jar directly from this [repository](https://oss.sonatype.org/content/repositories/snapshots/org/jeasy/easy-batch-core/6.0.0-SNAPSHOT/).
-
-NB: Please note that starting from v6, the maven coordinates of Easy Batch artifacts will change as follows:
-
-```xml
-<dependency>
-    <groupId>org.jeasy</groupId>
-    <artifactId>easy-batch-{$moduleName}</artifactId>
-    <version>6.0.0-SNAPSHOT</version>
-</dependency>
-```
+or download the jar directly from this [repository](https://oss.sonatype.org/content/repositories/snapshots/org/jeasy/easy-batch-core/6.0.1-SNAPSHOT/).
 
 ## Quick start archetype
 
@@ -55,9 +45,9 @@ In order to generate a quick start project, just run the following command:
 
 ```Shell
  $>mvn archetype:generate \
-    -DarchetypeGroupId=org.easybatch \
-    -DarchetypeArtifactId=easybatch-archetype \
-    -DarchetypeVersion=5.3.0
+    -DarchetypeGroupId=org.jeasy \
+    -DarchetypeArtifactId=easy-batch-archetype \
+    -DarchetypeVersion=6.0.0
 ```
 
 You will be asked for your project's groupId, artifactId, version and base package.
