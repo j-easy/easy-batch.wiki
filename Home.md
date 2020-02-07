@@ -1,8 +1,7 @@
 # What is Easy Batch?
 
-Welcome to the wiki of Easy Batch! Easy Batch is a framework that aims to simplify batch processing with Java. It's goal is to free you from boilerplate code for tedious tasks such as reading, writing, filtering, parsing, validating data and let you concentrate on your batch processing business logic.
-
-The motivation behind the framework is to make your life easier. Easy Batch is a lightweight framework that you can configure easily with a fluent Java API and run in a standalone mode or embedded in an application server.
+Easy Batch is a framework that aims to simplify batch processing with Java. It was **specifically** designed for simple ETL jobs. Writing batch applications requires a **lot** of boilerplate code: reading, writing, filtering, parsing and validating data, logging, reporting to name a few..
+The idea is to free you from these tedious tasks and let you focus on your batch application's logic.
 
 <div align="center">
 
