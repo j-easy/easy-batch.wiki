@@ -22,25 +22,24 @@ Here is a table of built-in readers and how to use them:
 
 |Data source |Reader |Record type |Module
 |-|-|-|-|
-|String|StringRecordReader|StringRecord|easybatch-core
-|Directory|FileRecordReader|FileRecord|easybatch-core
-|Iterable|IterableRecordReader|GenericRecord|easybatch-core
-|Standard input|StandardInputRecordReader|StringRecord|easybatch-core
-|Java 8 Stream|StreamRecordReader|GenericRecord|easybatch-stream
-|Flat file|FlatFileRecordReader|StringRecord|easybatch-flatfile
-|MS Excel file|MsExcelRecordReader|MsExcelRecord|easybatch-msexcel
-|Xml stream|XmlRecordReader|XmlRecord|easybatch-xml
-|Xml file|XmlFileRecordReader|XmlRecord|easybatch-xml
-|Json stream|JsonRecordReader|JsonRecord|easybatch-json
-|Json file|JsonFileRecordReader|JsonRecord|easybatch-json
-|Yaml stream|YamlRecordReader|YamlRecord|easybatch-yaml
-|Yaml file|YamlFileRecordReader|YamlRecord|easybatch-yaml
-|Relational database|JdbcRecordReader|JdbcRecord|easybatch-jdbc
-|Relational database|JpaRecordReader|GenericRecord|easybatch-jpa
-|Relational database|HibernateRecordReader|GenericRecord|easybatch-hibernate
-|MongoDB|MongoDBRecordReader|MongoDBRecord|easybatch-mongodb
-|BlockingQueue|BlockingQueueRecordReader|GenericRecord|easybatch-core
-|JmsQueue|JmsQueueRecordReader|JmsRecord|easybatch-jms
+|String|StringRecordReader|StringRecord|easy-batch-core
+|Directory|FileRecordReader|FileRecord|easy-batch-core
+|Iterable|IterableRecordReader|GenericRecord|easy-batch-core
+|Standard input|StandardInputRecordReader|StringRecord|easy-batch-core
+|Java 8 Stream|StreamRecordReader|GenericRecord|easy-batch-stream
+|Flat file|FlatFileRecordReader|StringRecord|easy-batch-flatfile
+|MS Excel file|MsExcelRecordReader|MsExcelRecord|easy-batch-msexcel
+|Xml stream|XmlRecordReader|XmlRecord|easy-batch-xml
+|Xml file|XmlFileRecordReader|XmlRecord|easy-batch-xml
+|Json stream|JsonRecordReader|JsonRecord|easy-batch-json
+|Json file|JsonFileRecordReader|JsonRecord|easy-batch-json
+|Yaml stream|YamlRecordReader|YamlRecord|easy-batch-yaml
+|Yaml file|YamlFileRecordReader|YamlRecord|easy-batch-yaml
+|Relational database|JdbcRecordReader|JdbcRecord|easy-batch-jdbc
+|Relational database|JpaRecordReader|GenericRecord|easy-batch-jpa
+|Relational database|HibernateRecordReader|GenericRecord|easy-batch-hibernate
+|BlockingQueue|BlockingQueueRecordReader|GenericRecord|easy-batch-core
+|JmsQueue|JmsRecordReader|JmsRecord|easybatch-jms
 
 
 ### Handling data reading failures
