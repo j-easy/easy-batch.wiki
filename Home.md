@@ -1,6 +1,6 @@
 # What is Easy Batch?
 
-Welcome to the Easy Batch wiki! Easy Batch is a framework that aims to simplify batch processing with Java. It's goal is to free you from boilerplate code for tedious tasks such as reading, writing, filtering, parsing, validating data and let you concentrate on your batch processing business logic.
+Welcome to the wiki of Easy Batch! Easy Batch is a framework that aims to simplify batch processing with Java. It's goal is to free you from boilerplate code for tedious tasks such as reading, writing, filtering, parsing, validating data and let you concentrate on your batch processing business logic.
 
 The motivation behind the framework is to make your life easier. Easy Batch is a lightweight framework that you can configure easily with a fluent Java API and run in a standalone mode or embedded in an application server.
 
@@ -73,15 +73,16 @@ Easy Batch provides the `Record` and `Batch` APIs to abstract data format and pr
 Let's suppose you have some tweets represented by a `Tweet` class and you want to transform them from CSV to XML. Here is how to do it with Easy Batch:
 
 ```java
-Job job = JobBuilder.aNewJob()
-    .named("transform tweets")
-    .reader(new FlatFileRecordReader("tweets.csv"))
-    .filter(new HeaderRecordFilter())
-    .mapper(new DelimitedRecordMapper(Tweet.class))
-    .marshaller(new XmlRecordMarshaller(Tweet.class))
-    .writer(new FileRecordWriter("tweets.xml"))
-    .batchSize(10)
-    .build();
+Path inputFile = Paths.get("tweets.csv");
+Path outputFile = Paths.get("tweets.xml");
+Job job = new JobBuilder()
+         .reader(new FlatFileRecordReader(inputFile))
+         .filter(new HeaderRecordFilter())
+         .mapper(new DelimitedRecordMapper(Tweet.class, "id", "user", "message"))
+         .marshaller(new XmlRecordMarshaller(Tweet.class))
+         .writer(new FileRecordWriter(outputFile))
+         .batchSize(10)
+         .build();
 
 JobExecutor jobExecutor = new JobExecutor();
 JobReport report = jobExecutor.execute(job);
