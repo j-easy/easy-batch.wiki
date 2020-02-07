@@ -1,6 +1,6 @@
 # Enable JMX monitoring
 
-Easy Batch allows you to monitor job execution and progress at runtime using JMX. The JMX MBean named `org.easybatch.core.monitor:name=YourJobName` exposes the following attributes:
+Easy Batch allows you to monitor job execution and progress at runtime using JMX. The JMX MBean named `org.jeasy.batch.jmx.monitor:name=YourJobName` exposes the following attributes:
 
 * The job start and end times
 * The job status
@@ -33,4 +33,4 @@ When you enable JMX monitoring, the job monitor will automatically send notifica
 * Specify the JMX port on which the job monitor should send notifications. This can be done using the `com.sun.management.jmxremote.port` JVM parameter
 * Use a `JobMonitorProxy` with a `JobMonitoringListener` to handle notifications
 
-Easy Batch provides a simple command line listener called `CliJobMonitoringListener` in the `easybatch-tools` module. This listener will print execution progress to the standard output.
+You can find an example of how to use these APIs in the [JMX tutorial](https://github.com/j-easy/easy-batch/tree/master/easy-batch-tutorials/src/main/java/org/jeasy/batch/tutorials/advanced/jmx).
