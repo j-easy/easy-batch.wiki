@@ -60,7 +60,7 @@ Easy Batch jobs can be configured with the following parameters:
 |batch size|long|100|the size of each batch
 |error threshold|long|+∞|error limit after which the job is aborted
 |enable jmx|boolean|false|enable JMX monitoring
-|enable batch scanning|boolean|false|enable batch scanning for the faulty record after a write operation
+|enable batch scanning|boolean|false|enable batch scanning for the faulty record after a failed write operation
 
 All parameters can be set through the `JobBuilder`. Here is an example:
 
