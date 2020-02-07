@@ -29,7 +29,7 @@ No. Easy Batch has been designed and implemented before the JSR 352 has been sub
 
 ## 6. Can I monitor Easy Batch execution with JMX?
 
-Yes. You can enable Jmx monitoring with `JobBuilder#enableJmx()`. This will register a JMX MBean named `org.jeasy.batch.core.monitor:name=YourJobName` at job startup.
+Yes. You can enable Jmx monitoring with `JobBuilder#enableJmx()`. This will register a JMX MBean named `org.jeasy.batch.jmx.monitor:name=YourJobName` at job startup.
 You can use any standard JMX compliant tool to monitor your job metrics.
 You can also use a `JobMonitorProxy` and register a `JobMonitoringListener` to listen to push notifications sent by the job at runtime.
 
