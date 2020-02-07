@@ -4,19 +4,19 @@ Here is a table of built-in marshallers and how to use them:
 
 |Marshaller |Module |Record type |Description
 |-|-|-|-|
-|DelimitedRecordMarshaller|easybatch-flatfile|StringRecord|marshals a POJO to CSV format
-|FixedLengthRecordMarshaller|easybatch-flatfile|StringRecord|marshals a POJO to fixed-length format
-|UnivocityFixedWidthRecordMarshaller|easybatch-univocity|StringRecord|marshals a POJO to fixed-width format using [Univocity](http://www.univocity.com)
-|ApacheCommonCsvRecordMarshaller|easybatch-apache-common-csv|StringRecord|marshals a POJO to CSV format using [Apache commons CSV](https://commons.apache.org/proper/commons-csv/)
-|UnivocityCsvRecordMarshaller|easybatch-univocity|StringRecord|marshals a POJO to CSV format using [Univocity](http://www.univocity.com)
-|UnivocityTsvRecordMarshaller|easybatch-univocity|StringRecord|marshals a POJO to TSV format using [Univocity](http://www.univocity.com)
-|XmlRecordMarshaller|easybatch-xml|XmlRecord|marshals a POJO annotated with `javax.xml.bind.annotation.XmlRootElement` to Xml format using Jaxb
-|XstreamRecordMarshaller|easybatch-xstream|XmlRecord|marshals a POJO to Xml format using [XStream](http://x-stream.github.io/)
-|GsonRecordMarshaller|easybatch-gson|JsonRecord|marshals a POJO to Json format using [Gson](https://github.com/google/gson)
-|JacksonRecordMarshaller|easybatch-jackson|JsonRecord|marshals a POJO to Json format using [Jackson](http://wiki.fasterxml.com/JacksonHome)
-|YamlRecordMarshaller|easybatch-yaml|YamlRecord|marshals a POJO to Yaml format using [yamlbeans](https://github.com/EsotericSoftware/yamlbeans)
-|MongoDBRecordMarshaller|easybatch-mongodb|MongoDBRecord|marshals a POJO to a Mongo DBObject instance using [Morphia](https://github.com/mongodb/morphia)
-|MsExcelRecordMarshaller|easybatch-msexcel|MsExcelRecord|marshals a POJO to MsExcel row using [Apache POI](https://poi.apache.org/)
+|DelimitedRecordMarshaller|easy-batch-flatfile|StringRecord|marshals a POJO to CSV format
+|FixedLengthRecordMarshaller|easy-batch-flatfile|StringRecord|marshals a POJO to fixed-length format
+|UnivocityFixedWidthRecordMarshaller|easy-batch-univocity|StringRecord|marshals a POJO to fixed-width format using [Univocity](http://www.univocity.com)
+|ApacheCommonCsvRecordMarshaller|easy-batch-apache-common-csv|StringRecord|marshals a POJO to CSV format using [Apache commons CSV](https://commons.apache.org/proper/commons-csv/)
+|UnivocityCsvRecordMarshaller|easy-batch-univocity|StringRecord|marshals a POJO to CSV format using [Univocity](http://www.univocity.com)
+|UnivocityTsvRecordMarshaller|easy-batch-univocity|StringRecord|marshals a POJO to TSV format using [Univocity](http://www.univocity.com)
+|XmlRecordMarshaller|easy-batch-xml|XmlRecord|marshals a POJO annotated with `javax.xml.bind.annotation.XmlRootElement` to Xml format using Jaxb
+|JsonRecordMarshaller|easy-batch-json|JsonRecord|marshals a POJO to Json format using JsonB
+|XstreamRecordMarshaller|easy-batch-xstream|XmlRecord|marshals a POJO to Xml format using [XStream](http://x-stream.github.io/)
+|GsonRecordMarshaller|easy-batch-gson|JsonRecord|marshals a POJO to Json format using [Gson](https://github.com/google/gson)
+|JacksonRecordMarshaller|easy-batch-jackson|JsonRecord|marshals a POJO to Json format using [Jackson](http://wiki.fasterxml.com/JacksonHome)
+|YamlRecordMarshaller|easy-batch-yaml|YamlRecord|marshals a POJO to Yaml format using [yamlbeans](https://github.com/EsotericSoftware/yamlbeans)
+|MsExcelRecordMarshaller|easy-batch-msexcel|MsExcelRecord|marshals a POJO to MsExcel row using [Apache POI](https://poi.apache.org/)
 
 ## Record marshalling considerations
 
@@ -25,4 +25,4 @@ By default, the `DelimitedRecordMarshaller`, `FixedLengthRecordMarshaller`, `Ope
 ### Custom field extraction
 
 In order to have more control over how to extract and format your domain object's fields, you can implement the `FieldExtractor` interface and supply your implementation at marshaller's construction time.
-Easy Batch provides the `BeanFieldExtractor` that uses Java Bean conventions to extract field from a POJO.
+Easy Batch provides the `BeanFieldExtractor` that uses Java Bean conventions to extract field from a POJO. It is also possible to use the `BeanFieldExtractor` to format field by registering a custom `TypeConverter<?, String>`.
