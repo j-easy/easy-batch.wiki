@@ -42,7 +42,7 @@ If you want to provide a custom type converter, you can implement the `org.easyb
 
 If a delimited record is not well formed, the `DelimitedRecordMapper` throws an exception that causes the record to be rejected in the following cases:
 
-* Fields number is not equal to the expected fields number (missing field, extra field, etc) as specified in the CSV RFC (section 2.4)](http://www.ietf.org/rfc/rfc4180.txt[).
+* Fields number is not equal to the expected fields number (missing field, extra field, etc) as specified in the CSV RFC [section 2.4](http://www.ietf.org/rfc/rfc4180.txt).
 * A field is not qualified as expected with the data qualifier, which means that the `DelimitedRecordMapper` expects all fields to be qualified when a qualifier is specified.
 
 ### `DelimitedRecordMapper` limitations
