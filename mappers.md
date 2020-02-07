@@ -12,22 +12,22 @@ There are several built-in record mappers to map records from a variety of data 
 
 |Record mapper|Expected record type|Module|Description
 |-|-|-|-|
-|DelimitedRecordMapper|StringRecord|easybatch-flatfile|Maps delimited-values records to Java objects
-|FixedLengthRecordMapper|StringRecord|easybatch-flatfile|Maps fixed-length field records to Java objects
-|UnivocityFixedWidthRecordMapper|StringRecord|easybatch-univocity|Maps fixed-width records to Java objects using [Univocity](http://www.univocity.com)
-|ApacheCommonCsvRecordMapper|StringRecord|easybatch-apache-common-csv|Maps delimited-values records to Java objects
-|OpenCsvRecordMapper|StringRecord|easybatch-opencsv|Maps delimited-values records to Java objects using [OpenCSV](http://opencsv.sourceforge.net/)
-|UnivocityCsvRecordMapper|StringRecord|easybatch-univocity|Maps comma separated-values records to Java objects using [Univocity](http://www.univocity.com)
-|UnivocityTsvRecordMapper|StringRecord|easybatch-univocity|Maps tab separated-values records to Java objects using [Univocity](http://www.univocity.com)
-|XmlRecordMapper|XmlRecord|easybatch-xml|Maps xml records to Java objects annotated with JAXB annotations
-|XstreamRecordMapper|XmlRecord|easybatch-xstream|Maps xml records to Java objects using [XStream](http://x-stream.github.io/)
-|JacksonRecordMapper|JsonRecord|easybatch-jackson|Maps json records to Java objects using [Jackson](http://wiki.fasterxml.com/JacksonHome)
-|GsonRecordMapper|JsonRecord|easybatch-gson|Maps json records to Java objects using [Gson](https://github.com/google/gson)
-|YamlRecordMapper|YamlRecord|easybatch-yaml|Maps yaml records to Java objects using [yamlbeans](https://github.com/EsotericSoftware/yamlbeans)
-|JdbcRecordMapper|JdbcRecord|easybatch-jdbc|Maps JDBC records to Java objects
-|SpringJdbcRecordMapper|JdbcRecord|easybatch-spring|Maps json records to Java objects using [Spring JDBC](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/jdbc.html)
-|MongoDBRecordMapper|MongoDBRecord|easybatch-mongodb|Maps mongodb records to Java objects using [Morphia](https://github.com/mongodb/morphia)
-|MsExcelRecordMapper|MsExcelRecord|easybatch-msexcel|Maps MsExcel records to Java objects using [Apache POI](https://poi.apache.org/)
+|DelimitedRecordMapper|StringRecord|easy-batch-flatfile|Maps delimited-values records to Java objects
+|FixedLengthRecordMapper|StringRecord|easy-batch-flatfile|Maps fixed-length field records to Java objects
+|UnivocityFixedWidthRecordMapper|StringRecord|easy-batch-univocity|Maps fixed-width records to Java objects using [Univocity](http://www.univocity.com)
+|ApacheCommonCsvRecordMapper|StringRecord|easy-batch-apache-common-csv|Maps delimited-values records to Java objects
+|OpenCsvRecordMapper|StringRecord|easy-batch-opencsv|Maps delimited-values records to Java objects using [OpenCSV](http://opencsv.sourceforge.net/)
+|UnivocityCsvRecordMapper|StringRecord|easy-batch-univocity|Maps comma separated-values records to Java objects using [Univocity](http://www.univocity.com)
+|UnivocityTsvRecordMapper|StringRecord|easy-batch-univocity|Maps tab separated-values records to Java objects using [Univocity](http://www.univocity.com)
+|XmlRecordMapper|XmlRecord|easy-batch-xml|Maps xml records to Java objects annotated with JAXB annotations
+|JsonRecordMapper|JsonRecord|easy-batch-json|Maps json records to Java objects using JsonB
+|XstreamRecordMapper|XmlRecord|easy-batch-xstream|Maps xml records to Java objects using [XStream](http://x-stream.github.io/)
+|JacksonRecordMapper|JsonRecord|easy-batch-jackson|Maps json records to Java objects using [Jackson](http://wiki.fasterxml.com/JacksonHome)
+|GsonRecordMapper|JsonRecord|easy-batch-gson|Maps json records to Java objects using [Gson](https://github.com/google/gson)
+|YamlRecordMapper|YamlRecord|easy-batch-yaml|Maps yaml records to Java objects using [yamlbeans](https://github.com/EsotericSoftware/yamlbeans)
+|JdbcRecordMapper|JdbcRecord|easy-batch-jdbc|Maps JDBC records to Java objects
+|SpringJdbcRecordMapper|JdbcRecord|easy-batch-spring|Maps json records to Java objects using [Spring JDBC](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/jdbc.html)
+|MsExcelRecordMapper|MsExcelRecord|easy-batch-msexcel|Maps MsExcel records to Java objects using [Apache POI](https://poi.apache.org/)
 
 Record mappers take a `Record`, map it's payload to a domain object and return another `Record` with the same header but with the domain object as payload.
 
