@@ -13,9 +13,7 @@ Writing data to a data sink is optional.
 
 # The Record and Batch APIs
 
-The framework provides `Record` and `Batch` APIs to abstract data format and process records in a consistent way regardless of the data source type.
-A record can be a line in a flat file, a tag in a XML file, a row in a database table, a file in a folder, etc.
-Here are some examples of records:
+The framework provides the `Record` and `Batch` APIs to abstract data format and process records in a consistent way regardless of the data source type. A record can be a line in a flat file, a tag in a XML file, a row in a database table, a file in a folder, etc. Here are some examples of records:
 
 [[images/record-samples.jpg]]
 
