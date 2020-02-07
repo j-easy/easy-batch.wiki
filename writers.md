@@ -58,12 +58,7 @@ Job job = new JobBuilder()
 
 This will make the writer retries at most 5 times waiting one second between each attempt. If after 5 attempts the data sink is still unreachable, the job will be aborted.
 
-### Performance notes
+### Batch scanning
 
-A `JdbcRecord` has a `java.sql.ResultSet` as payload. In a scenario where you have a master job that reads data from a relational database and dispatch them to workers,
-the master job could have finished reading the data source and dispatched all records to worker queues,
-while workers are still processing those records.
-Hence, the master job will close the database connection and the dispatched JDBC records are no more usable since their payload depend on the connection that has been closed by the master job!
+TBD
 
-A solution to this problem is to make the master job map JDBC records to domain objects and dispatch those objects safely to workers.
-You can find an example in the [fork/join tutorial](https://github.com/j-easy/easy-batch/tree/master/easybatch-tutorials/src/main/java/org/easybatch/tutorials/advanced/parallel#processing-data-in-parallel-with-forkjoin-model).
