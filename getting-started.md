@@ -9,7 +9,7 @@ Easy Batch requires a Java runtime. Here are Java versions required for each Eas
 | 3.x                  | 1.6                  |
 | 4.x                  | 1.6                  |
 | 5.x                  | 1.7                  |
-| 6.x                  | 8                    |
+| 6.x                  | 1.8                  |
 
 ## Maven artifact
 
