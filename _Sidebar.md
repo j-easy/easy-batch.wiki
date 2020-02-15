@@ -1,5 +1,6 @@
 * Introduction
   * [[Home|Home]]
+  * [[Motivation|motivation]]
   * [[Getting started|getting-started]]
 
 * User guide
