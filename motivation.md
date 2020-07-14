@@ -248,6 +248,7 @@ public class ProductJobWithEasyBatch {
                 .mapper(new DelimitedRecordMapper<>(Product.class, fields))
                 .validator(new BeanValidationRecordValidator())
                 .processor(new ProductProcessor())
+                .writer(new StandardOutputRecordWriter())
                 .build();
 
         JobExecutor jobExecutor = new JobExecutor();
