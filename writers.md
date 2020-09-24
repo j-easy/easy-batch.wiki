@@ -28,9 +28,10 @@ Here is a table of built-in writers and how to use them:
 |BlockingQueue|ContentBasedBlockingQueueRecordWriter|easybatch-core
 |BlockingQueue|RandomBlockingQueueRecordWriter|easybatch-core
 |Jms Queue|JmsQueueRecordWriter|easybatch-jms
-|Jms Queue|RoundRobinJmsQueueRecordWriter|easybatch-jms
-|Jms Queue|ContentBasedJmsQueueRecordWriter|easybatch-jms
-|Jms Queue|RandomJmsQueueRecordWriter|easybatch-jms
+|Jms Queue|RoundRobinJmsQueueRecordWriter|easybatch-integration
+|Jms Queue|ContentBasedJmsQueueRecordWriter|easybatch-integration
+|Jms Queue|RandomJmsQueueRecordWriter|easybatch-integration
+|Jms Queue|BroadcastJmsQueueRecordWriter|easybatch-integration
 
 ### Considerations and hints
 
