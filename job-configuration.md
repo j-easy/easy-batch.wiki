@@ -6,12 +6,6 @@ The `JobBuilder` API is the main entry point to configure and create batch jobs:
 Job job = new JobBuilder()
     .named("myJob")
     .build();
-
-// Or
-
-Job job = JobBuilder.aNewJob()
-    .named("myJob")
-    .build();
 ```
 
 By default, the job name is `job`.
@@ -65,10 +59,11 @@ Easy Batch jobs can be configured with the following parameters:
 All parameters can be set through the `JobBuilder`. Here is an example:
 
 ```java
-Job job = JobBuilder.aNewJob()
+Job job = new JobBuilder()
     .batchSize(50)
     .errorThreshold(10)
     .enableJmx(true)
     .enableBatchScanning(true)
+    // define batch components (reader, writer, etc)
     .build();
 ```
