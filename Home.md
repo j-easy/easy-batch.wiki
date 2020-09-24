@@ -74,11 +74,11 @@ Let's suppose you have some tweets represented by a `Tweet` class and you want t
 ```java
 Path inputFile = Paths.get("tweets.csv");
 Path outputFile = Paths.get("tweets.xml");
-Job job = new JobBuilder()
+Job job = new JobBuilder<String, String>()
          .reader(new FlatFileRecordReader(inputFile))
-         .filter(new HeaderRecordFilter())
-         .mapper(new DelimitedRecordMapper(Tweet.class, "id", "user", "message"))
-         .marshaller(new XmlRecordMarshaller(Tweet.class))
+         .filter(new HeaderRecordFilter<>())
+         .mapper(new DelimitedRecordMapper<>(Tweet.class, "id", "user", "message"))
+         .marshaller(new XmlRecordMarshaller<>(Tweet.class))
          .writer(new FileRecordWriter(outputFile))
          .batchSize(10)
          .build();
