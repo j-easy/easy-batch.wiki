@@ -10,10 +10,11 @@ Easy Batch requires a Java runtime. Here are Java versions required for each Eas
 | 4.x                  | 1.6                  |
 | 5.x                  | 1.7                  |
 | 6.x                  | 1.8                  |
+| 7.x                  | 11                   |
 
 ## Maven artifact
 
-To use Easy Batch, you have to add the `easy-batch-core-6.1.0.jar` to your application's classpath.
+To use Easy Batch, you have to add the `easy-batch-core-7.0.0.jar` to your application's classpath.
 
 If you use maven, add the following dependency to your project:
 
@@ -21,13 +22,13 @@ If you use maven, add the following dependency to your project:
 <dependency>
     <groupId>org.jeasy</groupId>
     <artifactId>easy-batch-core</artifactId>
-    <version>6.1.0</version>
+    <version>7.0.0</version>
 </dependency>
 ```
 
 ## Use a snapshot version
 
-The current development version is `7.0.0-SNAPSHOT`. To use this snapshot version, you need to decalre sonatype's snapshot repository in your `pom.xml`:
+The current development version is `7.0.1-SNAPSHOT`. To use this snapshot version, you need to decalre sonatype's snapshot repository in your `pom.xml`:
 
 ```xml
 <repository>
@@ -36,7 +37,7 @@ The current development version is `7.0.0-SNAPSHOT`. To use this snapshot versio
 </repository>
 ```
 
-or download the jar directly from this [repository](https://oss.sonatype.org/content/repositories/snapshots/org/jeasy/easy-batch-core/7.0.0-SNAPSHOT/).
+or download the jar directly from this [repository](https://oss.sonatype.org/content/repositories/snapshots/org/jeasy/easy-batch-core/7.0.1-SNAPSHOT/).
 
 ## Quick start archetype
 
@@ -47,7 +48,7 @@ In order to generate a quick start project, just run the following command:
  $>mvn archetype:generate \
     -DarchetypeGroupId=org.jeasy \
     -DarchetypeArtifactId=easy-batch-archetype \
-    -DarchetypeVersion=6.1.0
+    -DarchetypeVersion=7.0.0
 ```
 
 You will be asked for your project's groupId, artifactId, version and base package.
